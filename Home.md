@@ -1,1 +1,0 @@
-[[/path/to/image.png]]Welcome to the zkSforce wiki!
