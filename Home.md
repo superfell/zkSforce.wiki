@@ -1,1 +1,1 @@
-Welcome to the zkSforce wiki!
+[[/path/to/image.png]]Welcome to the zkSforce wiki!
