@@ -27,3 +27,5 @@ Here are the steps to add zkSforce to a new project in Xcode. (this assumes xcod
 [[images/6.png]]
 
 * close the settings window, and go ahead and build, you should get a clean build and now your ready to go!
+
+* For iOS projects, remove references to zkQueryResult_NSTableView.h/m since they break the build and apparently are not used anywhere...
