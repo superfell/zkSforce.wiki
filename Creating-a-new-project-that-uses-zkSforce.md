@@ -5,7 +5,7 @@ For newer versions of Xcode and target OS here are the bare headlines of things 
 * For projects with ARC (Automatic Reference Counting) you must mark all objects to be compiled without ARC by adding the compile flag "-fno-objc-arc" to all .m files (Target - Build Phases)
 * For iOS9+ ATS (Apple Transport Security) is active. It seems that salesforce.com does not support PFS (Perfect Forward Secrecy). In info.plist you can add flags to loosen certain aspects from the ATS policy. To turn it off completely add key "App Transport Security Settings"-"Allow Arbitrary Loads"=YES (Target - Info > Custom iOS Target Properties) 
 
-
+Here is how to add libxml2 to your projects in Xcode 3.2:
 * In your project, create a new group to contain the zksforce source files
 * Right click on the group and select Add existing files, navigate to the directory where you put zksforce, and select all the files.
 * On the add dialog sheet, leave everything on the defaults.
