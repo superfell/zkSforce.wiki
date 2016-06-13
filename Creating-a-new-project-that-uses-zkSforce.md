@@ -3,7 +3,7 @@ Here are the steps to add zkSforce to a new project in Xcode. (this assumes xcod
 For newer versions of Xcode and target OS here are the bare headlines of things to set up:
 * Add libxml2 (including search paths for the associated header files) to your project. How to do it varies from version to version. For Xcode 3.2 you find a detailed description below.
 * For projects with ARC (Automatic Reference Counting) you must mark all objects to be compiled without ARC by adding the compile flag "-fno-objc-arc" to all .m files (Target - Build Phases)
-* For iOS9+ ATS (Apple Transport Security) is active. It seems that salesforce.com does not support PFS (Perfect Forward Secrecy). In info.plist you can add flags to loosen certain aspects from the ATS policy. To turn it off completely add key "App Transport Security Settings"-"Allow Arbitrary Loads"=YES (Target - Info > Custom iOS Target Properties) 
+* For iOS9+/OSX10.11 ATS (Apple Transport Security) is active. It seems that salesforce.com does not support PFS (Perfect Forward Secrecy). See the readme.md file for details on how to update the info.plist to handle this.
 
 Here is how to add libxml2 to your projects in Xcode 3.2:
 * In your project, create a new group to contain the zksforce source files
