@@ -1,3 +1,6 @@
+** This is hopelessly out of date, if you can't get it going from the general info here, use cocoa-pods.
+
+
 Here are the steps to add zkSforce to a new project in Xcode. (this assumes xcode 3.2)
 
 For newer versions of Xcode and target OS here are the bare headlines of things to set up:
